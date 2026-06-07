@@ -1,0 +1,66 @@
+{
+  "name": "openmoe",
+  "description": "Base-model layer — OpenMoE-BFT (Opus lane).",
+  "url": "https://openmoe.ai",
+  "version": "0.1.0",
+  "provider": {
+    "organization": "CSOAI-ORG",
+    "url": "https://csoai.org"
+  },
+  "capabilities": {
+    "streaming": true,
+    "pushNotifications": false,
+    "stateTransitionHistory": true
+  },
+  "defaultInputModes": [
+    "text"
+  ],
+  "defaultOutputModes": [
+    "text",
+    "json"
+  ],
+  "skills": [
+    {
+      "id": "openmoe-bft",
+      "name": "openmoe-bft",
+      "description": "Tool: openmoe-bft (part of openmoe.ai hive L5)"
+    },
+    {
+      "id": "openMCP",
+      "name": "openMCP",
+      "description": "Tool: openMCP (part of openmoe.ai hive L5)"
+    },
+    {
+      "id": "a2a-mesh",
+      "name": "Cross-hive A2A call",
+      "description": "Can call other MEOK hives via A2A (with user consent)"
+    },
+    {
+      "id": "memoria-commit",
+      "name": "Versioned memory commit",
+      "description": "Commits to memoria namespace 'openmoe'"
+    }
+  ],
+  "securitySchemes": {
+    "oauth2": {
+      "type": "oauth2",
+      "flows": {
+        "authorizationCode": {
+          "authorizationUrl": "https://openmoe.ai/oauth/authorize",
+          "tokenUrl": "https://openmoe.ai/oauth/token",
+          "scopes": {
+            "read": "Read hive state",
+            "write": "Invoke tools (x402-metered)",
+            "audit": "Read audit trail"
+          }
+        }
+      }
+    }
+  },
+  "x402Pricing": {
+    "enabled": true,
+    "currency": "USD",
+    "amount": "0.01",
+    "freeCallsPerIPPerDay": "10"
+  }
+}
