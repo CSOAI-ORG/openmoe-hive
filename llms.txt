@@ -1,0 +1,38 @@
+# openmoe.ai
+
+> Base-model layer — OpenMoE-BFT (Opus lane).
+> Open. Transparent. Governed.
+
+## Key facts
+
+- **Domain:** openmoe.ai
+- **Tier:** infra
+- **MCP endpoint:** https://openmoe.ai/mcp (streamable-HTTP, MCP 1.27.2)
+- **A2A Agent Card:** https://openmoe.ai/.well-known/agent-card.json
+- **Open source:** https://github.com/CSOAI-ORG/openmoe-hive (MIT)
+- **Pricing (x402 micro-call):** x402 $ 0.01/call (free tier: 10/day)
+- **Pricing (SaaS tier):** Micro-Pay (per-call)
+- **Memory mode:** shared
+- **Knowledge subgraph scope:** OpenMoE base model, BFT consensus, expert routing, signet receipts
+
+## Tools exposed (MCP)
+
+- openmoe-bft
+- openMCP
+
+## Cross-hive integrations
+
+- openMCP (cross-post + score)
+- meok.ai (production deployment)
+
+## Brand
+
+- **Palette:** OpenMoE amber + research slate
+- **Voice:** Researcher, byzantine-fault-tolerant, expert-routing-aware. Speaks in 'expert' and 'BFT'.
+
+## Sources
+
+- Hive architecture: https://github.com/CSOAI-ORG/meok-compliance-gateway/blob/main/FLEET_BASE.md
+- Global strategy: see the MEOK memory file meok-global-strategy-2026-06-07
+- Crown jewels: see the MEOK memory file meok-crown-jewels-2026-06-07
+- GEO strategy: see the MEOK memory file meok-geo-strategy-2026-06-07
