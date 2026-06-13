@@ -1,0 +1,21 @@
+{
+  "acpVersion": "0.1",
+  "agent": {
+    "name": "openmoe",
+    "description": "Base-model layer \u2014 OpenMoE-BFT (Opus lane).",
+    "version": "0.1.0",
+    "provider": "CSOAI-ORG",
+    "interfaces": [
+      {
+        "type": "a2a",
+        "url": "https://openmoe.ai"
+      }
+    ],
+    "capabilities": [
+      "openmoe-bft",
+      "openMCP",
+      "a2a-mesh",
+      "memoria-commit"
+    ]
+  }
+}
