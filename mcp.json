@@ -1,0 +1,14 @@
+{
+  "name": "openmoe.ai",
+  "title": "OpenMoE — Open Mixture of Experts",
+  "description": "Community-driven open-source Mixture-of-Experts AI models, training, and inference orchestration.",
+  "cluster": "CONSUMER",
+  "servers": [
+        { "id": "moe-mcp.sov3.meok.ai", "url": "https://moe-mcp.sov3.meok.ai/", "protocol": "mcp-1.0" },
+    { "id": "training-mcp.sov3.meok.ai", "url": "https://training-mcp.sov3.meok.ai/", "protocol": "mcp-1.0" },
+    { "id": "inference-mcp.sov3.meok.ai", "url": "https://inference-mcp.sov3.meok.ai/", "protocol": "mcp-1.0" }
+  ],
+  "registrar": "https://mcp-registry.sov3.meok.ai/register",
+  "protocol": "https://openMCP.ai/protocol",
+  "$schema": "https://openMCP.ai/schemas/mcp-server-list.json"
+}
